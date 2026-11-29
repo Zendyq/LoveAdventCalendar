@@ -150,7 +150,112 @@ const contents = {
     src: 'premios/5.webp',
     text: 'Te lo has ganado 💗',
   },
-  // ...sigue con 5, 6, 7... hasta el 24
+  6: {
+    type: 'image',
+    title: 'Vale por un abrazo',
+    src: 'premios/6.png',
+    text: 'Un abrazo enorme, de esos que te dejan sin respiración 🤗',
+  },
+  7: {
+    type: 'image',
+    title: 'Mi foto favorita',
+    src: 'premios/7.jpeg',
+    text: 'Cada vez que la veo sonrío.',
+  },
+  8: {
+    type: 'audio',
+    title: 'Cancion que me recuerda a ti',
+    src: 'premios/8.mp3',
+    text: 'Dale al play y cierra los ojos 🎶',
+  },
+  9: {
+    type: 'text',
+    title: 'Algo que me encanta de ti',
+    text: 'Me encanta la forma en la que te ries y me miras, cada vez que te veo sonreír soy feliz.',
+  },
+  10: {
+    type: 'text',
+    title: '¡¡DESEO...!!',
+    text: '¿Que desearias para el año que viene?',
+  },
+  11: {
+    type: 'image',
+    title: '¿Tienes hambre? 😋',
+    src: 'premios/11.png',
+    text: 'Cena a tu elección, yo cocino o yo invito 🍝\n(tú decides)',
+
+  },
+  12: {
+    type: 'text',
+    title: 'Aquel día',
+    text: 'Jamas olvidare el dia que nos dimos nuestro primer beso, fue perfecto 💑.',
+  },
+  13: {
+    type: 'text',
+    title: 'Tres cosas',
+    text: 'Gracias por cuidarme.\nGracias por tu cariño.\nGracias por aceptarme tal y como soy.',
+  },
+  14: {
+    type: 'audio',
+    title: 'Un audio para ti',
+    src: 'premios/14.mp3',
+    text: 'Escúchalo cuando tengas un mal dia 💌',
+  },
+  15: {
+    type: 'text',
+    title: '¡¡ELIGES PLAN!!',
+    text: 'Hacemos lo que tú quieras, sin excusas ni condiciones. Tú eliges 💗',
+  },
+  16: {
+    type: 'image',
+    title: '¡¡NOCHE DE PELI!!',
+    src: 'premios/16.png',
+    text: 'La peli que quieras 🍿',
+  },
+  17: {
+    type: 'image',
+    title: '¡¡Nuestro futuro michi!!',
+    src: 'premios/17.png',
+  },
+  18: {
+    type: 'text',
+    title: 'Lo que más espero',
+    text: 'Lo que más espero de estas Navidades es pasarlas contigo y que el año que viene te haga mas feliz que este ⛄',
+  },
+  19: {
+    type: 'image',
+    title: 'Mira qué monos',
+    src: 'premios/19.jpeg',
+    text: 'Lo que nos costo hacerla jsjsj 😂',
+  },
+  20: {
+    type: 'audio',
+    title: 'Para despertar bien',
+    src: 'premios/20.mp3',
+    text: 'Un mensajito para levantarte con energía 🌞',
+  },
+  21: {
+    type: 'image',
+    title: '¿Te sientes estresada?',
+    src: 'premios/21.png',
+    text: '¡¡Vamos a romper cosas!! 💆',
+  },
+  22: {
+    type: 'text',
+    title: 'Casi casi...',
+    text: 'Quedan solo dos días para Nochebuena\n ¿¿Estas nerviosa?? 🎄',
+  },
+  23: {
+    type: 'image',
+    title: '¿Como esta mi bombon?',
+    src: 'premios/23.png',
+    text: '¡Lo mas dulce para mi niña! 🍫',
+  },
+  24: {
+    type: 'text',
+    title: '¡Feliz Navidad, Eca! 💗',
+    text: 'Gracias por este año y por todo lo que viene.\nTe quiero muchísimo 🎅✨\n Tienes un regalo esperandote tendras que verme...💗',
+  },
 }
 
 // Si a un día aún no le has puesto contenido, sale esto
@@ -174,7 +279,7 @@ function isUnlocked(n) {
   // return true
 
   // 🧪 TESTING: simular que hoy es otro día (ej. 10 de diciembre)
-   return new Date(2026, 11, 10) >= new Date(2026, 11, n)
+  // return new Date(2026, 11, 10) >= new Date(2026, 11, n)
 
   // ✅ REAL
   return now.value >= new Date(2026, 11, n)
