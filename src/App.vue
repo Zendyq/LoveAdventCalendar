@@ -130,24 +130,24 @@ const contents = {
   2: {
     type: 'image',
     title: 'Un recuerdo',
-    src: 'src/premios/2.jpg',
+    src: 'premios/2.jpg',
     text: 'Nuestra primera cita.',
   },
   3: {
     type: 'video',
     title: 'Navidad felinaa MIAU 🐈',
-    src: 'src/premios/3.mp4',
+    src: 'premios/3.mp4',
   },
   4: {
     type: 'audio',
     title: 'Para escuchar',
-    src: 'src/premios/4.mp3',
+    src: 'premios/4.mp3',
     text: 'Ponte los cascos 🎧',
   },
   5: {
     type: 'image',
     title: '¡¡PREMIO!!',
-    src: 'src/premios/5.webp',
+    src: 'premios/5.webp',
     text: 'Te lo has ganado 💗',
   },
   // ...sigue con 5, 6, 7... hasta el 24
